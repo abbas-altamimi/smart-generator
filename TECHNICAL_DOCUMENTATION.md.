@@ -1,1 +1,37 @@
+Technical Documentation
 
+Smart Generator – المولدة الذكية
+
+1. Project Overview
+
+Smart Generator is a web-based application designed to manage electric generator subscriptions, customers, and payment records.
+
+2. Main Capabilities
+
+- Customer management.
+- Subscription management.
+- Monthly billing calculations.
+- Payment tracking.
+- Outstanding balance monitoring.
+- Payment status classification.
+
+3. Deployment
+
+- Platform: Netlify
+- Application type: Web Application
+- Deployment status: Published
+- Live URL: https://incredible-brioche-d766c4.netlify.app/
+
+4. Source Code Status
+
+The original development source code is not currently available in this repository. The repository is used for project documentation and professional portfolio purposes.
+
+5. Developer
+
+Abbas Abdullah Hajim Al-Tamimi
+
+Software Developer and Technology Project Founder.
+
+6. Documentation Purpose
+
+This document records the project's purpose, capabilities, deployment information, and current documentation status.
